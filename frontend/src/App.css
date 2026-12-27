@@ -330,3 +330,547 @@ nav {
 html {
   scroll-behavior: smooth;
 }
+.builder-page {
+  padding: 40px 8%;
+}
+
+.builder-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.form-section,
+.preview-section {
+  padding: 25px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background: white;
+}
+
+.builder-page {
+  padding: 40px 8%;
+  background: #f8fafc;
+  min-height: 100vh;
+}
+
+.builder-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.builder-heading h1 {
+  color: #1e293b;
+  margin-bottom: 10px;
+}
+
+.builder-heading p {
+  color: #64748b;
+}
+
+.builder-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  align-items: start;
+}
+
+.form-section,
+.preview-section {
+  padding: 25px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background: white;
+}
+
+.form-section h2,
+.preview-section h2 {
+  margin-bottom: 20px;
+  color: #1e293b;
+}
+
+.form-section form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-section input,
+.form-section textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  font: inherit;
+}
+
+.form-section textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.form-section button {
+  padding: 12px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.error-message {
+  color: red;
+}
+
+.preview-section h1 {
+  margin: 15px 0;
+  color: #1e293b;
+}
+
+.preview-section h3 {
+  margin-top: 25px;
+  margin-bottom: 10px;
+}
+
+.preview-section p {
+  color: #475569;
+  line-height: 1.6;
+}
+@media (max-width: 768px) {
+  .builder-page {
+    padding: 30px 5%;
+  }
+
+  .builder-container {
+    grid-template-columns: 1fr;
+  }
+
+  .builder-heading h1 {
+    font-size: 28px;
+  }
+}
+/* EDUCATION SECTION */
+
+.education-section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.education-section h3 {
+  font-size: 20px;
+  color: #1e293b;
+  margin-bottom: 5px;
+}
+
+/* EDUCATION CARD */
+
+.education-entry {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 20px;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  transition: 0.3s ease;
+}
+
+.education-entry:hover {
+  border-color: #93c5fd;
+}
+
+.education-entry input {
+  width: 100%;
+  box-sizing: border-box;
+  margin: 0;
+}
+
+/* ADD EDUCATION BUTTON */
+
+.education-section .add-btn {
+  background-color: #eff6ff;
+  color: #2563eb;
+  border: 2px dashed #2563eb;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+  transition: 0.3s ease;
+}
+
+.education-section .add-btn:hover {
+  background-color: #dbeafe;
+}
+
+/* REMOVE EDUCATION BUTTON */
+
+.education-entry .remove-btn {
+  background-color: #fef2f2;
+  color: #dc2626;
+  border: 1px solid #fecaca;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  align-self: flex-end;
+  transition: 0.3s ease;
+}
+
+.education-entry .remove-btn:hover {
+  background-color: #dc2626;
+  color: white;
+}
+
+/* EDUCATION LIVE PREVIEW */
+
+.education-preview {
+  margin-top: 15px;
+  padding: 12px 16px;
+  border-left: 3px solid #2563eb;
+  background-color: #f8fafc;
+  border-radius: 0 8px 8px 0;
+  overflow-wrap: anywhere;
+}
+
+.education-preview h4 {
+  font-size: 18px;
+  color: #1e293b;
+  margin: 0 0 8px;
+}
+
+.education-preview p {
+  font-size: 15px;
+  color: #64748b;
+  margin: 5px 0;
+}
+
+/* INPUT FOCUS EFFECT */
+
+.form-section input:focus,
+.form-section textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+/* SKILLS SECTION */
+
+.skills-section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.skills-section h3 {
+  font-size: 20px;
+  color: #1e293b;
+  margin-bottom: 5px;
+}
+
+/* SKILL INPUT */
+
+.skill-input-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.skill-input-container input {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+}
+
+.skill-input-container .add-skill-btn {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 14px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  width: auto;
+  transition: 0.3s ease;
+}
+
+.skill-input-container .add-skill-btn:hover {
+  background-color: #1d4ed8;
+}
+
+/* SKILL TAGS */
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skill-tag {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #eff6ff;
+  color: #2563eb;
+  border: 1px solid #bfdbfe;
+  padding: 8px 14px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 500;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.skill-tag span {
+  overflow-wrap: anywhere;
+}
+
+/* REMOVE SKILL BUTTON */
+
+.skill-tag .remove-skill-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  color: #2563eb;
+  border: none;
+  padding: 0;
+  margin: 0;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.skill-tag .remove-skill-btn:hover {
+  background-color: #fee2e2;
+  color: #dc2626;
+}
+
+/* LIVE PREVIEW SKILLS */
+
+.skills-preview-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.skill-preview {
+  background-color: #eff6ff;
+  color: #1d4ed8;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+  .skill-input-container {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .skill-input-container .add-skill-btn {
+    width: 100%;
+  }
+}
+@media (min-width: 901px) {
+  .preview-section {
+    position: sticky;
+    top: 20px;
+    align-self: flex-start;
+    max-height: calc(100vh - 40px);
+    overflow-y: auto;
+    box-sizing: border-box;
+  }
+}
+/* WORK EXPERIENCE */
+
+.experience-section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.experience-section h3 {
+  font-size: 20px;
+  color: #1e293b;
+  margin-bottom: 5px;
+}
+
+/* EXPERIENCE CARD */
+
+.experience-entry {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 20px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+}
+
+.experience-entry:hover {
+  border-color: #93c5fd;
+}
+
+.experience-entry input,
+.experience-entry textarea {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+/* DATES */
+
+.experience-dates {
+  display: flex;
+  gap: 15px;
+}
+
+.experience-dates label {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #475569;
+}
+
+.experience-dates input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.experience-dates input:disabled {
+  background: #e2e8f0;
+  color: #94a3b8;
+  cursor: not-allowed;
+}
+
+/* CHECKBOX FIX */
+
+.experience-entry .checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: #475569;
+  cursor: pointer;
+}
+
+.experience-entry .checkbox-label input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  padding: 0;
+  accent-color: #2563eb;
+  cursor: pointer;
+}
+
+/* DESCRIPTION */
+
+.experience-entry textarea {
+  min-height: 120px;
+  resize: vertical;
+  font-family: inherit;
+}
+
+/* ADD BUTTON */
+
+.experience-section .add-experience-btn {
+  background: #eff6ff;
+  color: #2563eb;
+  border: 2px dashed #2563eb;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  width: 100%;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.experience-section .add-experience-btn:hover {
+  background: #dbeafe;
+}
+
+/* REMOVE BUTTON */
+
+.experience-entry .remove-experience-btn {
+  background: #fef2f2;
+  color: #dc2626;
+  border: 1px solid #fecaca;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  align-self: flex-end;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.experience-entry .remove-experience-btn:hover {
+  background: #dc2626;
+  color: white;
+}
+
+/* EXPERIENCE PREVIEW */
+
+.experience-preview {
+  margin-top: 15px;
+  padding: 16px;
+  border-left: 3px solid #2563eb;
+  background: #f8fafc;
+  border-radius: 0 8px 8px 0;
+  overflow-wrap: anywhere;
+}
+
+.experience-preview h4 {
+  font-size: 18px;
+  color: #1e293b;
+  margin: 0 0 8px;
+}
+
+.experience-preview .experience-company {
+  color: #2563eb;
+  font-weight: 600;
+  margin: 5px 0;
+}
+
+.experience-preview .experience-duration {
+  font-size: 14px;
+  color: #64748b;
+}
+
+.experience-preview .experience-description {
+  font-size: 15px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+  .experience-dates {
+    flex-direction: column;
+  }
+
+  .experience-entry {
+    padding: 15px;
+  }
+}
